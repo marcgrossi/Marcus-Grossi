@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora Vida Útil Estrutura de Concreto",
+  "description": "Calculadora técnica de Vida Útil Residual para estruturas de concreto armado baseada no Modelo de Tuutti (Carbonatação), com geração de relatório assistida por IA.",
+  "requestFramePermissions": []
+}
